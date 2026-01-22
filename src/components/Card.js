@@ -1,12 +1,31 @@
 import { Link } from "react-router-dom";
 
-export default function Card({ card, onDelete, busy }) {
-  /* TODO: Complete the Card component
-    - display the card image and name
-    - display the card ID
-    - edit button linking to edit page
-    - delete button calling onDelete with the card object
-    - style as a card UI */
+function Card({ card, onDelete }) {
+  const handleDelete = () => {
+    const confirmed = window.confirm(
+      "Are you sure you want to delete this card?"
+    );
 
-  return <div></div>;
+    if (confirmed) {
+      onDelete(card.id);
+    }
+  };
+
+  return (
+    <div className="card">
+      <img src={card.card_pic} alt={card.card_name} />
+      <h3>{card.card_name}</h3>
+
+      <Link className="button" to={`/cards/${card.id}/edit`}>
+        Edit
+      </Link>
+
+      <button className="button danger" onClick={handleDelete}>
+        Delete
+      </button>
+    </div>
+  );
 }
+
+export default Card;
+

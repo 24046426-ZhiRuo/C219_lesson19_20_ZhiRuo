@@ -1,9 +1,10 @@
-import { Link } from "react-router-dom";
-
-export default function Home() {
-  /* TODO: Design and complete the Home page
-    - display instructions
-    - link to Cards page
-    - style as a landing page */
-  return <main></main>;
+function Home() {
+  return (
+    <div className="app">
+      <h1>Card Management App</h1>
+      <p>Use the navigation bar to view, add, edit, or delete cards.</p>
+    </div>
+  );
 }
+
+export default Home;

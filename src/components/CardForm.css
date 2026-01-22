@@ -1,0 +1,47 @@
+.form-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 60px;
+}
+
+.card-form {
+  width: 350px;
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.card-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.card-form input:focus {
+  outline: none;
+  border-color: #4f46e5;
+}
+
+.card-form button {
+  width: 100%;
+  padding: 12px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.card-form button:hover {
+  background: #4338ca;
+}
